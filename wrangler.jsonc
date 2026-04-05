@@ -1,6 +1,6 @@
 {
   "main": "dist/_worker.js/index.js",
-  "name": "",
+  "name": "strikeout",      
   "compatibility_date": "2026-02-22",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
@@ -11,7 +11,7 @@
     "enabled": true
   },
   "vars": {
-    "SITE_NAME": "BuffStreams",
+    "SITE_NAME": "strikeout",
     "API": "https://opensheet.elk.sh/1ix5l3ZAUY3KM15cegwIv3lgfv1t6TlDQp7zsKAIK53s/1",
     "PUBLIC_BASE_URL": "https://astro-react-streaming-site.pages.dev"
   }
