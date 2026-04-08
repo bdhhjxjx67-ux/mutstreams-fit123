@@ -1,0 +1,26 @@
+---
+export const prerender = false;
+
+// Get query parameter ?url=...
+const urlParams = new URL(Astro.request.url).searchParams;
+const url = urlParams.get("url");
+
+let decodedUrl = "";
+
+try {
+  if (url) {
+    // Decode Base64 (browser-safe)
+    decodedUrl = decodeURIComponent(escape(atob(url)));
+  }
+} catch (e) {
+  console.error("Invalid Base64 URL:", e);
+}
+
+// Redirect if valid
+if (decodedUrl) {
+  return Astro.redirect(decodedUrl);
+}
+---
+<p style="color:white; font-family:sans-serif; text-align:center; margin-top:50px;">
+  Invalid or missing URL
+</p>
